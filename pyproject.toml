@@ -80,3 +80,10 @@ include = [
 
 [tool.hatch.build.targets.wheel]
 packages = ["dmsroute"]
+
+[dependency-groups]
+tutorials = [
+  "ipykernel>=6.29",
+  "matplotlib>=3.8",
+  "nbmake>=1.5",
+]
