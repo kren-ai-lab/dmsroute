@@ -1,0 +1,28 @@
+# DMSRoute 0.1.2 tutorial collection. Paths are relative to the repository root.
+# The notebook anchors data paths and writes summaries to a fresh run directory.
+proteingym:
+  resource: dms_indels
+  dir_base: .cache/dmsroute_tutorials/05_yaml_pipeline_and_reproducible_collection/pipeline_data/proteingym
+  default_build_kwargs:
+    score_col: DMS_score
+    add_relative_score: false
+    add_binary_label: false
+    add_wildtype_row: false
+    drop_failed: false
+  datasets:
+    - dataset_id: ODP2_GEOSE_Tsuboyama_2023_1W4G_indels
+
+mavedb:
+  dir_base: .cache/dmsroute_tutorials/05_yaml_pipeline_and_reproducible_collection/pipeline_data/mavedb
+  default_build_kwargs:
+    add_relative_score: false
+    add_binary_label: false
+    add_wildtype_row: false
+    drop_failed: false
+  datasets:
+    - dataset_id: urn:mavedb:00000081-a-1
+      hgvs_col: hgvs_pro
+      score_col: score
+
+output:
+  summary_dir: .cache/dmsroute_tutorials/05_yaml_pipeline_and_reproducible_collection/pipeline_data/summaries

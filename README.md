@@ -40,6 +40,10 @@ dmsroute --help
 Development setup and validation commands are documented in
 [`DEVELOPMENT.md`](https://github.com/kren-ai-lab/dms-route/blob/main/DEVELOPMENT.md).
 
+## Tutorials
+
+Follow the [guided tutorials](tutorials/README.md) for catalog discovery, acquisition, direct local builders, variant and score quality control, and a reproducible YAML collection. The existing [examples](examples/) are separate standalone workflows.
+
 ## Quick start
 
 Inspect a MaveDB score set:
@@ -214,7 +218,7 @@ print(result.dataset_path)
 ```
 
 Local tables can be standardized with `build_proteingym_dataset`,
-`build_proteingym_indel_dataset`, and `build_mavedb_dataset`.
+`build_proteingym_indel_dataset`, and `build_mavedb_dataset`. The [local-builder tutorial](tutorials/03_standardization_and_quality.ipynb) shows their raw inputs, WT metadata, row validation, and how they differ from acquisition.
 
 ## Documentation
 
