@@ -216,3 +216,7 @@ cache/
 # Local repository archives
 /DMSRoute-v*.zip
 /dms-parser.zip
+
+# Generated tutorial runs and local material
+/tutorials/outputs/
+/tutorials/.cache/
