@@ -1,10 +1,17 @@
-# DMSRoute
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
+  <img alt="DMSRoute" src="docs/logo-light.svg" width="400">
+</picture>
 
 [![PyPI](https://img.shields.io/pypi/v/dmsroute?style=flat-square)](https://pypi.org/project/dmsroute/)
 [![PyVersions](https://img.shields.io/pypi/pyversions/dmsroute?style=flat-square)](https://github.com/kren-ai-lab/dms-route)
 [![Tests](https://img.shields.io/github/actions/workflow/status/kren-ai-lab/dms-route/ci.yml?style=flat-square)](https://github.com/kren-ai-lab/dms-route/actions/workflows/ci.yml)
 ![License](https://img.shields.io/github/license/kren-ai-lab/dms-route?style=flat-square)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21924522-blue?style=flat-square)](https://doi.org/10.5281/zenodo.21924522)
+
+</div>
 
 DMSRoute obtains and standardizes Deep Mutational Scanning (DMS) datasets
 from ProteinGym and MaveDB. It provides a command-line interface, a Python API,
